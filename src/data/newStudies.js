@@ -5,7 +5,7 @@ export const portfolioPlatformStudy = {
   category: 'portfolio-projects',
   title: 'Portfolio platform',
     shortTitle: 'Portfolio platform',
-    order: 5,
+    order: 10,
   legacySlugs: [
     'portfolio-ci-cd-security',
     'portfolio-frontend',

@@ -94,8 +94,9 @@ export default function BlueprintSkillsSection() {
             Core <span className="text-gradient-neon">Technologies</span>
           </h2>
           <p className="text-muted-foreground mt-4 max-w-2xl mx-auto text-sm leading-relaxed">
-            Consolidated from the public projects linked here: AWS guardrails, the banking demo, Healthcare_Apps, and the
-            portfolio platform. The same toolchain I use for junior and mid-level DevSecOps and cloud security work.
+            Consolidated from the public projects linked here: AWS guardrails, the banking demo, Healthcare_Apps, the
+            five-stage cybersecurity roadmap labs, and the portfolio platform. The same toolchain I use for junior and
+            mid-level DevSecOps and cloud security work.
           </p>
         </motion.div>
 
