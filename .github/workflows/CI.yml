@@ -14,7 +14,6 @@ on:
       - opened
       - synchronize
       - reopened
-      - closed
   workflow_dispatch:
 
 permissions:
@@ -82,18 +81,6 @@ jobs:
               repo: context.repo.repo,
               body: `Preview ready:\n${process.env.PREVIEW_URL}`
             })
-
-  pages-preview-cleanup:
-    if: github.event_name == 'pull_request' && github.event.action == 'closed'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: cloudflare/pages-action@v1
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: ${{ env.CLOUDFLARE_PAGES_PROJECT }}
-          branch: ${{ github.head_ref }}
-          directory: dist
 
   pages-deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
