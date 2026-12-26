@@ -5,6 +5,7 @@
 import { BuildingOffice2Icon, HeartIcon } from '@heroicons/react/24/outline'
 import { awsGuardrailPipelineStudy, awsGuardrailScannerStudy } from './awsStudies.js'
 import { portfolioPlatformStudy } from './newStudies.js'
+import { roadmapStudies } from './roadmapStudies.js'
 
 /** @typedef {{ title: string, items: string[] }} PipelineStage */
 
@@ -63,11 +64,18 @@ export const projectCategories = [
     order: 3,
   },
   {
+    id: 'cybersecurity-roadmap-projects',
+    label: 'Cybersecurity roadmap',
+    description:
+      'Five completed hands-on labs: How Systems Talk, the JWT auth lab, the OWASP break-and-fix lab, Kubernetes and cloud hardening, and detection and response.',
+    order: 4,
+  },
+  {
     id: 'portfolio-projects',
     label: 'Portfolio platform',
     description:
       'This site together with the shared CI/CD, Kubernetes, scheduled scanning, and threat-model repositories that support it.',
-    order: 4,
+    order: 5,
   },
 ]
 
@@ -272,8 +280,8 @@ export const caseStudies = [
       diagramCaption: null,
     },
   },
+  ...roadmapStudies,
   portfolioPlatformStudy,
-
 ]
 
 export function projectRepos(project) {
@@ -315,7 +323,7 @@ export function getAllCaseStudySlugs() {
   return caseStudies.map((c) => c.slug)
 }
 
-/** Homepage grid: featured studies in display order (AWS, banking, healthcare, portfolio). */
+/** Homepage grid: featured studies in display order (AWS, banking, healthcare, roadmap, portfolio). */
 export function getHomePageCaseStudies() {
   return caseStudies
     .filter((c) => c.featured)

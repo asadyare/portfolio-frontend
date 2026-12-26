@@ -16,13 +16,18 @@ const PORTFOLIO_REPOS = [
   'https://github.com/asadyare/portfolio-threat-model',
 ]
 
-test('homepage projects are ordered AWS, banking, healthcare, portfolio', () => {
+test('homepage projects are ordered AWS, banking, healthcare, roadmap, portfolio', () => {
   const slugs = getHomePageCaseStudies().map((study) => study.slug)
   assert.deepEqual(slugs, [
     'aws-guardrail-pipeline',
     'aws-guardrail-scanner',
     'secure-banking-app',
     'healthcare-apps',
+    'how-systems-talk',
+    'jwt-auth-lab',
+    'owasp-break-fix-lab',
+    'k8s-cloud-hardening-lab',
+    'detection-response-lab',
     'portfolio-platform',
   ])
 })
@@ -46,6 +51,27 @@ test('portfolio platform keeps the five repository links', () => {
     PORTFOLIO_REPOS,
   )
   assert.deepEqual(platform.legacySlugs, LEGACY_PORTFOLIO_SLUGS)
+})
+
+test('cybersecurity roadmap studies keep the five published repository URLs', () => {
+  const expected = [
+    ['how-systems-talk', 'https://github.com/asadyare/how-systems-talk'],
+    ['jwt-auth-lab', 'https://github.com/asadyare/jwt-auth-lab'],
+    ['owasp-break-fix-lab', 'https://github.com/asadyare/owasp-break-fix-lab'],
+    ['k8s-cloud-hardening-lab', 'https://github.com/asadyare/k8s-cloud-hardening-lab'],
+    ['detection-response-lab', 'https://github.com/asadyare/detection-response-lab'],
+  ]
+  for (const [slug, url] of expected) {
+    const study = caseStudies.find((item) => item.slug === slug)
+    assert.ok(study, slug)
+    assert.equal(study.category, 'cybersecurity-roadmap-projects')
+    assert.equal(projectRepos(study)[0].url, url)
+    assert.equal(
+      resolveRoute(`/projects/cybersecurity-roadmap-projects/${slug}`).title,
+      `${study.title} | Asad Ali Hassan`,
+    )
+  }
+  assert.equal(resolveRoute('/projects/cybersecurity-roadmap-projects').kind, 'page')
 })
 
 test('AWS guardrail studies keep the published repository URLs', () => {

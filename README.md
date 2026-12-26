@@ -38,12 +38,13 @@ Aligned with **`BlueprintSkillsSection`** (home “Core Technologies”) and too
 
 ### Project case studies (by domain)
 
-Shown in this order: AWS guardrails, the secure banking app, the healthcare apps, then the portfolio platform.
+Shown in this order: AWS guardrails, the secure banking app, the healthcare apps, the five-stage cybersecurity roadmap, then the portfolio platform.
 
 - **`/projects`** — hub.
 - **`/projects/aws-guardrail-projects`** — AWS Guardrail Pipeline (GitLab CI, Terraform baseline, not applied in the default jobs) and AWS Guardrail Scanner (read-only Python and boto3).
 - **`/projects/bank-app-projects/secure-banking-app`** — banking-style SPA (slug unchanged).
 - **`/projects/healthcare-app-projects/healthcare-apps`** — CareConnect360, MedTrack Pro, and HealthHub Mobile.
+- **`/projects/cybersecurity-roadmap-projects`** — How Systems Talk, JWT Auth Lab, OWASP Break-and-Fix Lab, Kubernetes and Cloud Hardening Lab, and Detection and Response Lab.
 - **`/projects/portfolio-projects/portfolio-platform`** — this site plus the CI/CD, Kubernetes, daily security, and threat-model repositories, with every repo link kept.
 - Old URLs such as **`/projects/portfolio-ci-cd-security`** redirect to the portfolio platform study.
 

@@ -34,11 +34,18 @@ export const categories = [
     order: 3,
   },
   {
+    id: 'cybersecurity-roadmap-projects',
+    label: 'Cybersecurity roadmap',
+    description:
+      'Five completed hands-on labs: How Systems Talk, the JWT auth lab, the OWASP break-and-fix lab, Kubernetes and cloud hardening, and detection and response.',
+    order: 4,
+  },
+  {
     id: 'portfolio-projects',
     label: 'Portfolio platform',
     description:
       'This site together with the shared CI/CD, Kubernetes, scheduled scanning, and threat-model repositories that support it.',
-    order: 4,
+    order: 5,
   },
 ]
 
@@ -77,6 +84,46 @@ export const studies = [
   },
   {
     order: 5,
+    category: 'cybersecurity-roadmap-projects',
+    slug: 'how-systems-talk',
+    title: 'How Systems Talk',
+    description:
+      'Stage 1 lab: Linux networking, DNS, TCP, HTTP, TLS, cookies and sessions, Wireshark and Burp Suite captures, and an offline Python pcap summary.',
+  },
+  {
+    order: 6,
+    category: 'cybersecurity-roadmap-projects',
+    slug: 'jwt-auth-lab',
+    title: 'Identity and JWT Auth Lab',
+    description:
+      'Stage 2 lab: FastAPI JWT login, least privilege, OAuth and OIDC with Keycloak, stolen-token replay, and hardening fixes proved by security tests.',
+  },
+  {
+    order: 7,
+    category: 'cybersecurity-roadmap-projects',
+    slug: 'owasp-break-fix-lab',
+    title: 'OWASP Break-and-Fix Lab',
+    description:
+      'Stage 3 lab: SQL injection, XSS, IDOR, and SSRF reproduced and fixed in FastAPI, compared with Semgrep and OWASP ZAP, and gated in SHA-pinned CI.',
+  },
+  {
+    order: 8,
+    category: 'cybersecurity-roadmap-projects',
+    slug: 'k8s-cloud-hardening-lab',
+    title: 'Kubernetes and Cloud Hardening Lab',
+    description:
+      'Stage 4 lab: Minikube and Calico hardening after Kubernetes Goat, RBAC and secrets fixes, AWS Terraform controls, and SHA-pinned Trivy, Checkov, and Gitleaks CI.',
+  },
+  {
+    order: 9,
+    category: 'cybersecurity-roadmap-projects',
+    slug: 'detection-response-lab',
+    title: 'Detection and Response Lab',
+    description:
+      'Stage 5 lab: a localhost Loki and Grafana SIEM, Sigma and LogQL detections, Falco runtime rules, CloudTrail IAM detections, and a NIST SP 800-61 runbook.',
+  },
+  {
+    order: 10,
     category: 'portfolio-projects',
     slug: 'portfolio-platform',
     title: 'Portfolio platform',
@@ -156,7 +203,7 @@ export function resolveRoute(pathname) {
   if (path === '/projects') {
     return page(
       'Projects | Asad Ali Hassan',
-      'Case studies: AWS account guardrails, a secure banking app demo, healthcare applications, and the portfolio platform.',
+      'Case studies: AWS account guardrails, a secure banking app demo, healthcare applications, a five-stage cybersecurity roadmap, and the portfolio platform.',
       path,
     )
   }

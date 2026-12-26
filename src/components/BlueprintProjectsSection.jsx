@@ -20,8 +20,8 @@ export default function BlueprintProjectsSection() {
           </h2>
           <p className="text-muted-foreground mt-4 max-w-2xl mx-auto text-sm leading-relaxed">
             AWS account guardrails first (the scanner and the GitLab pipeline), then the secure banking app, the
-            healthcare apps, then the portfolio platform (this site plus the CI, Kubernetes, scheduled scanning, and
-            threat-model repositories).
+            healthcare apps, the five-stage cybersecurity roadmap labs, then the portfolio platform (this site plus the
+            CI, Kubernetes, scheduled scanning, and threat-model repositories).
           </p>
           <p className="mt-6">
             <Link

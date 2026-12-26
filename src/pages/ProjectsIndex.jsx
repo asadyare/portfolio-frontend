@@ -13,7 +13,7 @@ export default function ProjectsIndex() {
   usePageMeta({
     title: 'Projects | Asad Ali Hassan',
     description:
-      'Case studies: AWS guardrails, a secure banking app demo, healthcare applications, and the portfolio platform.',
+      'Case studies: AWS guardrails, a secure banking app demo, healthcare applications, a five-stage cybersecurity roadmap, and the portfolio platform.',
     path: '/projects',
   })
   const sorted = [...projectCategories].sort((a, b) => a.order - b.order)
@@ -28,7 +28,8 @@ export default function ProjectsIndex() {
               Case studies by <span className="text-gradient-neon">domain</span>
             </h1>
             <p className="text-muted-foreground mt-5 max-w-2xl mx-auto leading-relaxed">
-              AWS account guardrails, the secure banking app, the healthcare apps, and the portfolio platform.
+              AWS account guardrails, the secure banking app, the healthcare apps, the five-stage cybersecurity roadmap,
+              and the portfolio platform.
             </p>
           </motion.div>
         </div>
